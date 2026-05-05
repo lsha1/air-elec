@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air-Elec Hobart | Refrigeration, Air Conditioning & Electrical Services | Southern Tasmania</title>
+    <meta name="description" content="Air-Elec Hobart provides expert refrigeration, air conditioning, and electrical services across Southern Tasmania. Fully licensed & insured with 25+ years combined experience. Call 03 6123 9403 for a free quote.">
+    <meta name="keywords" content="refrigeration Hobart, air conditioning Tasmania, electrical services Southern TAS, heat pump installation, split system, ducted air conditioning, HVAC Hobart, electrician Cambridge TAS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark-teal: #226D7A;
+            --bright-cyan: #22B8D1;
+            --black: #0a0a0a;
+            --dark-bg: #111111;
+            --white: #ffffff;
+            --gray-100: #f4f4f5;
+            --gray-200: #e4e4e7;
+            --gray-400: #a1a1aa;
+            --gray-600: #52525b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--white);
+            background: var(--black);
+            line-height: 1.6;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(34,183,209,0.1);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .nav-logo svg {
+            height: 40px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--gray-200);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--bright-cyan);
+        }
+
+        .nav-cta {
+            background: var(--bright-cyan);
+            color: var(--black) !important;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-weight: 600 !important;
+            transition: background 0.2s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--dark-teal) !important;
+            color: var(--white) !important;
+        }
+
+        .mobile-menu {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 8rem 2rem 4rem;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1920&q=80') center/cover no-repeat;
+            filter: brightness(0.3);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(10,10,10,0.9) 0%, rgba(34,109,122,0.4) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 720px;
+            z-index: 2;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(34,183,209,0.1);
+            border: 1px solid rgba(34,183,209,0.3);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: var(--bright-cyan);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 span {
+            color: var(--bright-cyan);
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--gray-200);
+            margin-bottom: 2rem;
+            max-width: 560px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: var(--bright-cyan);
+            color: var(--black);
+            padding: 0.9rem 2rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: var(--dark-teal);
+            color: var(--white);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 0.9rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid var(--gray-400);
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--bright-cyan);
+            color: var(--bright-cyan);
+        }
+
+        /* QUICK CONTACT BAR */
+        .quick-contact {
+            background: var(--dark-teal);
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .quick-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .quick-contact-item svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--bright-cyan);
+        }
+
+        .quick-contact-item a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .quick-contact-item a:hover {
+            color: var(--bright-cyan);
+        }
+
+        /* TRUST BAR */
+        .trust-bar {
+            background: var(--dark-bg);
+            border-top: 1px solid rgba(34,183,209,0.1);
+            border-bottom: 1px solid rgba(34,183,209,0.1);
+            padding: 3rem 2rem;
+        }
+
+        .trust-grid {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .trust-item h3 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--bright-cyan);
+        }
+
+        .trust-item p {
+            font-size: 0.85rem;
+            color: var(--gray-400);
+            margin-top: 0.25rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* SERVICES */
+        .services {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            color: var(--bright-cyan);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: var(--gray-400);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin-bottom: 3rem;
+        }
+
+        .services .section-label,
+        .services .section-title,
+        .services .section-subtitle {
+            text-align: center;
+        }
+
+        .services .section-subtitle {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .reviews-inner .section-label,
+        .reviews-inner .section-title {
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: rgba(17,17,17,0.8);
+            border: 1px solid rgba(34,183,209,0.1);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--bright-cyan);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 40px rgba(34,183,209,0.1);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(34,183,209,0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+        }
+
+        .service-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--bright-cyan);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            color: var(--gray-400);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        /* WHY US */
+        .why-us {
+            padding: 6rem 2rem;
+            background: linear-gradient(180deg, var(--dark-bg) 0%, var(--black) 100%);
+        }
+
+        .why-us-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .why-us-image {
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+        }
+
+        .why-us-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .why-us-content ul {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .why-us-content li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .why-us-content li svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--bright-cyan);
+            fill: none;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .why-us-content li div h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .why-us-content li div p {
+            color: var(--gray-400);
+            font-size: 0.9rem;
+        }
+
+        /* GALLERY */
+        .gallery {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.02);
+        }
+
+        /* REVIEWS */
+        .reviews {
+            padding: 6rem 2rem;
+            background: var(--dark-bg);
+        }
+
+        .reviews-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .review-card {
+            background: rgba(10,10,10,0.6);
+            border: 1px solid rgba(34,183,209,0.1);
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        .review-stars {
+            color: #facc15;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-card p {
+            color: var(--gray-200);
+            font-size: 0.95rem;
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .review-author {
+            color: var(--gray-400);
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* SERVICE AREA */
+        .service-area {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .area-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 2rem;
+        }
+
+        .area-tag {
+            background: rgba(34,183,209,0.08);
+            border: 1px solid rgba(34,183,209,0.2);
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--gray-200);
+            font-weight: 500;
+        }
+
+        /* CTA / FORM */
+        .cta-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, var(--dark-teal) 0%, rgba(34,109,122,0.8) 100%);
+        }
+
+        .cta-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .cta-inner h2 {
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .cta-inner > p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1.05rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .form-container {
+            background: rgba(10,10,10,0.4);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 2.5rem;
+            text-align: left;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--gray-200);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            color: var(--white);
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--bright-cyan);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-group select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23a1a1aa' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+        }
+
+        .form-submit {
+            margin-top: 1.5rem;
+            width: 100%;
+            background: var(--bright-cyan);
+            color: var(--black);
+            padding: 1rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .form-submit:hover {
+            background: var(--white);
+        }
+
+        .form-note {
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* MINI FORM (top) */
+        .mini-form {
+            background: rgba(10,10,10,0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(34,183,209,0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            max-width: 500px;
+        }
+
+        .mini-form h3 {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: var(--bright-cyan);
+        }
+
+        .mini-form-row {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .mini-form-row input {
+            flex: 1;
+            min-width: 140px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 6px;
+            padding: 0.65rem 0.9rem;
+            color: var(--white);
+            font-size: 0.9rem;
+            font-family: inherit;
+        }
+
+        .mini-form-row input:focus {
+            outline: none;
+            border-color: var(--bright-cyan);
+        }
+
+        .mini-form-btn {
+            background: var(--bright-cyan);
+            color: var(--black);
+            padding: 0.65rem 1.5rem;
+            border: none;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-family: inherit;
+            white-space: nowrap;
+        }
+
+        .mini-form-btn:hover {
+            background: var(--white);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--black);
+            border-top: 1px solid rgba(34,183,209,0.1);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .footer-brand p {
+            color: var(--gray-400);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            max-width: 300px;
+        }
+
+        .footer-col h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--gray-200);
+            margin-bottom: 1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 0.6rem;
+        }
+
+        .footer-col a {
+            color: var(--gray-400);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .footer-col a:hover {
+            color: var(--bright-cyan);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 3rem auto 0;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            color: var(--gray-600);
+            font-size: 0.8rem;
+        }
+
+        .footer-licence {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-licence span {
+            color: var(--gray-600);
+            font-size: 0.8rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why-us-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-inner {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .quick-contact {
+                gap: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .trust-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-logo">
+            <svg viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="25" cy="25" r="20" fill="#226D7A"/>
+                <path d="M15 25 L20 18 L30 18 L35 25 L30 32 L20 32 Z" fill="#22B8D1"/>
+                <path d="M22 22 L28 22 L28 28 L22 28 Z" fill="#ffffff"/>
+                <text x="52" y="32" font-family="Inter, sans-serif" font-weight="800" font-size="22" fill="#ffffff">AIR-ELEC</text>
+            </svg>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#areas">Areas</a></li>
+            <li><a href="#contact" class="nav-cta">Get a Free Quote</a></li>
+        </ul>
+        <button class="mobile-menu">☰</button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Fully Licensed & Insured — ABN Verified
+            </div>
+            <h1>Refrigeration, Aircon & Electrical for <span>Southern Tasmania</span></h1>
+            <p>From heat pumps to full electrical fit-outs, we handle everything with air or electricity. Over 25 years combined experience keeping Hobart homes and businesses comfortable, safe, and running.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-primary">
+                    Get Your Free Quote
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="tel:0361239403" class="btn-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    03 6123 9403
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- QUICK CONTACT -->
+    <div class="quick-contact">
+        <div class="quick-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:0361239403">03 6123 9403</a>
+        </div>
+        <div class="quick-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6" fill="none" stroke="#22B8D1" stroke-width="2"/></svg>
+            <a href="mailto:admin@air-elec.com.au">admin@air-elec.com.au</a>
+        </div>
+        <div class="quick-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Cambridge, TAS 7170
+        </div>
+    </div>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <h3>25+</h3>
+                <p>Years Combined Experience</p>
+            </div>
+            <div class="trust-item">
+                <h3>5.0 ★</h3>
+                <p>Google Rating</p>
+            </div>
+            <div class="trust-item">
+                <h3>100%</h3>
+                <p>Licensed & Insured</p>
+            </div>
+            <div class="trust-item">
+                <h3>FREE</h3>
+                <p>No-Obligation Quotes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">One Team for Everything Air & Electrical</h2>
+        <p class="section-subtitle">No need to juggle multiple tradies. We cover refrigeration, aircon, and electrical — all under one roof, all done properly.</p>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M6 6l12 12M18 6L6 18"/></svg>
+                </div>
+                <h3>Air Conditioning</h3>
+                <p>Split systems, ducted solutions, and multi-head units. We design, supply, and install systems matched to your space — whether it's a single room or an entire commercial fit-out.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 12h4M14 12h4M6 8h2M6 16h2"/></svg>
+                </div>
+                <h3>Refrigeration</h3>
+                <p>Commercial coolrooms, display fridges, and residential refrigeration. We repair, maintain, and install refrigeration systems that keep running when it matters most.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </div>
+                <h3>Electrical</h3>
+                <p>From switchboard upgrades to full rewires, lighting installs to safety inspections. Licensed electrical work for homes, rentals, and commercial properties across Southern TAS.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/><circle cx="12" cy="12" r="4"/></svg>
+                </div>
+                <h3>Heat Pumps</h3>
+                <p>Energy-efficient heating for Tasmanian winters. We supply and install the right heat pump for your home, sized correctly so it actually keeps you warm without blowing the power bill.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <h3>Repairs & Maintenance</h3>
+                <p>Something not working right? We diagnose and fix issues fast — aircon not cooling, fridge running warm, electrical faults. Scheduled maintenance plans available to prevent breakdowns.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM12 8v8M8 12h8"/></svg>
+                </div>
+                <h3>Sanitising & Air Quality</h3>
+                <p>Professional HVAC sanitising to remove mould, bacteria, and allergens from your system. Cleaner air for your family or customers — especially important in older ducted systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-us" id="about">
+        <div class="why-us-inner">
+            <div class="why-us-image">
+                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80" alt="HVAC technician working on air conditioning unit" loading="lazy">
+            </div>
+            <div class="why-us-content">
+                <div class="section-label">Why Air-Elec</div>
+                <h2 class="section-title">Local Crew. Proper Qualifications.</h2>
+                <p class="section-subtitle">We live and work in Southern Tasmania. When you call, you get us — not a call centre.</p>
+                <ul>
+                    <li>
+                        <svg viewBox="0 0 24 24" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <div>
+                            <h4>Fully Licensed & Insured</h4>
+                            <p>Electrical licence, refrigerant handling licence, full public liability. Everything above board.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <div>
+                            <h4>One Call Does It All</h4>
+                            <p>Refrigeration, aircon, and electrical handled by the same qualified team. Saves you time and money.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <div>
+                            <h4>Free Quotes, No Pressure</h4>
+                            <p>We'll come out, assess the job, and give you an honest quote. No obligation, no hard sell.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <div>
+                            <h4>Meticulous Work</h4>
+                            <p>Every job completed with attention to detail — tidy installs, proper testing, and a clean site when we leave.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- REVIEWS -->
+    <section class="reviews" id="reviews">
+        <div class="reviews-inner">
+            <div class="section-label">What People Say</div>
+            <h2 class="section-title">5-Star Rated Across the Board</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"From the fast quote to my new aircon supplied and fitted in days! Being a bit tech challenged, the patience shown explaining everything was brilliant. Stress-free experience."</p>
+                    <div class="review-author">— Local Homeowner, Derwent Valley</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Replaced our old system with a modern, energy-efficient solution. Noticed the difference immediately — warmer in winter, cooler in summer, and the power bill actually went down."</p>
+                    <div class="review-author">— Residential Client, Southern TAS</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Reliable, tidy, and actually showed up when they said they would. Hard to find that in a tradie these days. Will be using Air-Elec for all our electrical and aircon work going forward."</p>
+                    <div class="review-author">— Property Manager, Hobart</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE AREA -->
+    <section class="service-area" id="areas">
+        <div class="section-label">Where We Work</div>
+        <h2 class="section-title">Servicing All of Southern Tasmania</h2>
+        <p class="section-subtitle" style="margin: 0 auto 2rem;">Based in Cambridge, we cover Hobart and surrounding areas within a wide radius.</p>
+        <div class="area-tags">
+            <span class="area-tag">Hobart CBD</span>
+            <span class="area-tag">Cambridge</span>
+            <span class="area-tag">Sandy Bay</span>
+            <span class="area-tag">Glenorchy</span>
+            <span class="area-tag">Kingston</span>
+            <span class="area-tag">Huon Valley</span>
+            <span class="area-tag">Derwent Valley</span>
+            <span class="area-tag">Clarence</span>
+            <span class="area-tag">Sorell</span>
+            <span class="area-tag">Brighton</span>
+            <span class="area-tag">New Norfolk</span>
+            <span class="area-tag">Bridgewater</span>
+            <span class="area-tag">Lauderdale</span>
+            <span class="area-tag">Howrah</span>
+            <span class="area-tag">Bellerive</span>
+            <span class="area-tag">Moonah</span>
+        </div>
+    </section>
+
+    <!-- CTA FORM -->
+    <section class="cta-section" id="contact">
+        <div class="cta-inner">
+            <h2>Get Your Free, No-Obligation Quote</h2>
+            <p>Tell us what you need and we'll get back to you fast — usually within a few hours during business days.</p>
+            <div class="form-container">
+                <form onsubmit="event.preventDefault(); alert('Thanks! We\'ll be in touch shortly.');">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="aircon-install">Air Conditioning — Install</option>
+                                <option value="aircon-repair">Air Conditioning — Repair</option>
+                                <option value="heat-pump">Heat Pump</option>
+                                <option value="refrigeration">Refrigeration</option>
+                                <option value="electrical">Electrical</option>
+                                <option value="maintenance">Maintenance / Service</option>
+                                <option value="sanitising">Sanitising</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="suburb">Your Suburb</label>
+                            <input type="text" id="suburb" name="suburb" placeholder="e.g. Sandy Bay">
+                        </div>
+                        <div class="form-group">
+                            <label for="urgency">How Urgent?</label>
+                            <select id="urgency" name="urgency">
+                                <option value="no-rush">No rush — just getting quotes</option>
+                                <option value="soon">Within the next week or two</option>
+                                <option value="urgent">Urgent — need help ASAP</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Tell Us More (Optional)</label>
+                            <textarea id="message" name="message" placeholder="Any details about the job — brand of unit, what's happening, access issues, etc."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="form-submit">Send My Quote Request →</button>
+                    <p class="form-note">No spam, no follow-up pressure. Just an honest quote from a local team.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <svg viewBox="0 0 200 50" width="150" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="20" fill="#226D7A"/>
+                    <path d="M15 25 L20 18 L30 18 L35 25 L30 32 L20 32 Z" fill="#22B8D1"/>
+                    <path d="M22 22 L28 22 L28 28 L22 28 Z" fill="#ffffff"/>
+                    <text x="52" y="32" font-family="Inter, sans-serif" font-weight="800" font-size="22" fill="#ffffff">AIR-ELEC</text>
+                </svg>
+                <p>Your local one-stop shop for refrigeration, air conditioning, and electrical services in Southern Tasmania. Fully licensed, insured, and committed to quality work.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Air Conditioning</a></li>
+                    <li><a href="#services">Refrigeration</a></li>
+                    <li><a href="#services">Electrical</a></li>
+                    <li><a href="#services">Heat Pumps</a></li>
+                    <li><a href="#services">Repairs</a></li>
+                    <li><a href="#services">Sanitising</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Areas</h4>
+                <ul>
+                    <li><a href="#areas">Hobart</a></li>
+                    <li><a href="#areas">Cambridge</a></li>
+                    <li><a href="#areas">Glenorchy</a></li>
+                    <li><a href="#areas">Kingston</a></li>
+                    <li><a href="#areas">Huon Valley</a></li>
+                    <li><a href="#areas">Derwent Valley</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0361239403">03 6123 9403</a></li>
+                    <li><a href="mailto:admin@air-elec.com.au">admin@air-elec.com.au</a></li>
+                    <li><a href="#contact">Free Quote</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Air-Elec Hobart. All rights reserved.</p>
+            <div class="footer-licence">
+                <span>Licensed Electrical Contractor</span>
+                <span>Licensed Refrigerant Handler</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
